@@ -38,7 +38,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/yourusername/ai-data-analysis.git
+git clone https://github.com/rachit1626362/ai-data-analysis.git
 cd ai-data-analysis
 
 Install dependencies:
